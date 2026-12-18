@@ -27,7 +27,7 @@ seaborn, Datashader, geopandas).
 
 ## Data
 
-- **Source:** [Chicago Data Portal, Traffic Crashes, link], downloaded [date].
+- **Source:** https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes/85ca-t3if/about_data
 - **Raw file:** 
   - 1,030,098 rows and 48 columns, from March 2013 to February 2026.
 - **Scope used:** 
@@ -77,12 +77,10 @@ Text
 <img src="figures/eda/05-daily-crashes.png"/>
 
 ### The extreme days
-Two-panel map: quietest day, busiest day, plus the explanation of
+Three-panel map: quietest day, typical day, busiest day, plus the explanation of
 6 February 2025.
 
-### Where crashes happen
-Density map and a sentence on the hotspots. The data covers Chicago only, so the
-empty area around the city is not a lack of crashes.
+<img src="figures/geospatial/extreme_days.png">
 
 ## Limitations
 
@@ -95,23 +93,24 @@ empty area around the city is not a lack of crashes.
 
 ## Repository structure
 ```text
-chicago-traffic-accidents/
-├───data/
-│       chicago-crashes-geo.parquet
-│       chicago-crashes.parquet
-│       chicago_boundaries.geojson
-├───figures/ 
-│   ├───eda/
-│   │       01-yoy-change.png
-│   │       02-crashes-per-month.png
-│   │       03-crashes-heatmap.png
-│   │       04-crash-types-causes.png
-│   │       05-daily-crashes.png
-│   │       example.png
-│   └───geospatial/
-│    
-└───notebooks/
-    │   01-data-conversion.ipynb
-    │   02-crashes-analysis.ipynb
-    │   03-geospatial-analysis.ipynb
+chicago-crashes-analysis/
+├── README.md
+├── data
+│   ├── chicago-crashes-geo.parquet
+│   ├── chicago-crashes.parquet
+│   └── chicago_boundaries.geojson
+├── figures
+│   ├── eda
+│   │   ├── 01-yoy-change.png
+│   │   ├── 02-crashes-per-month.png
+│   │   ├── 03-crashes-heatmap.png
+│   │   ├── 04-crash-types-causes.png
+│   │   ├── 05-daily-crashes.png
+│   │   └── example.png
+│   └── geospatial
+│        └── extreme_days.png
+└── notebooks
+    ├── 01-data-conversion.ipynb
+    ├── 02-crashes-analysis.ipynb
+    └── 03-geospatial-analysis.ipynb
 ```
