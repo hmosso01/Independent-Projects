@@ -27,7 +27,7 @@ seaborn, Datashader, geopandas).
 
 ## Data
 
-- **Source:** https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes/85ca-t3if/about_data
+- **Source:** [City of Chicago](https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes/85ca-t3if/about_data)
 - **Raw file:** 
   - 1,030,098 rows and 48 columns, from March 2013 to February 2026.
 - **Scope used:** 
@@ -52,35 +52,35 @@ seaborn, Datashader, geopandas).
 ### Year-over-Year change in accidents
 Text
 
-<img src="figures/eda/01-yoy-change.png"/>
+<img src="figures/eda/01-yoy-change.png" width="1000"/>
 
 ### Crashes over time
 Yearly chart and monthly line chart. Daily series with 7-day average and weekday
 boxplot.
 
-<img src="figures/eda/02-crashes-per-month.png"/>
+<img src="figures/eda/02-crashes-per-month.png" width="1000"/>
 
 ### When crashes happen
 Weekday by hour heatmap, one or two sentences of reading.
 
-<img src="figures/eda/03-crashes-heatmap.png"/>
+<img src="figures/eda/03-crashes-heatmap.png" width="1000"/>
 
 ### What crashes look like
 Parked vehicles (23%), rear-end (21%), same-direction sideswipes (15%), turning (15%)
 and angle crashes (11%) account for about 85% of crashes. 
 
-<img src="figures/eda/04-crash-types-causes.png"/>
+<img src="figures/eda/04-crash-types-causes.png" width="1000"/>
 
 ### Daily crashes from 2018 to 2025
 Text
 
-<img src="figures/eda/05-daily-crashes.png"/>
+<img src="figures/eda/05-daily-crashes.png" width="1000"/>
 
 ### The extreme days
 Three-panel map: quietest day, typical day, busiest day, plus the explanation of
 6 February 2025.
 
-<img src="figures/geospatial/extreme_days.png">
+<img src="figures/geospatial/extreme_days.png" width="1000"/>
 
 ## Limitations
 
