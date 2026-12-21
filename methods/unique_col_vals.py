@@ -29,9 +29,13 @@ def df_inspection(df, columns=None, max_show=15):
     """
     columns = list(df.columns) if columns is None else list(columns)
 
-    print(f"Shape: {df.shape}\n")
+    print("Dataframe head:")
+    display(df.head())
+    print("Dataframe shape:")
+    print(f"Shape: {df.shape}")
+    print(separator)
+    print("Dataframe dtypes:")
     display(df.dtypes.to_frame("dtype").join(df.isna().sum().rename("nulls")))
-    print()
 
     uniques = {}
     last = len(columns) - 1
@@ -48,7 +52,7 @@ def df_inspection(df, columns=None, max_show=15):
         uniques[col] = values
 
         print(f"'{col}' [{len(values)} unique values]")
-        display(values[:max_show])
+        print(values[:max_show])
         if len(values) > max_show:
             print(f"... showing {max_show} of {len(values)}")
 

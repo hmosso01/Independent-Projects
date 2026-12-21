@@ -2,15 +2,15 @@
 
 ## Data
 
-- **Source:** [Chicago Data Portal, Traffic Crashes, URL], downloaded on [DATE].
+- **Source:** [City of Chicago](https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes/85ca-t3if/about_data), downloaded on February 2026.
 - **Raw file:** 1,030,098 rows and 48 columns (36 kept), with crash dates from 2013-03-03 to 2026-02-19.
 - **Scope:** 2018-01-01 to 2025-12-31, 877,899 crashes (85% of the file). Records for 2013-2015 are nearly
   absent, and monthly counts rise from about 2,500 in early 2016 to about 10,000 by late 2017, which is
-  consistent with a change in reporting and not in crashes (Figure [N]). 2026 is a partial year.
+  consistent with a change in reporting and not in crashes. 2026 is a partial year.
 - **Coordinates:** 7,151 nulls plus 55 coordinates stored as 0 (converted to nulls) leave 7,206 crashes (0.8%)
   without a usable location. They are excluded from maps only.
 - **Missing injury data:** 1,986 crashes have no injury information. They were labelled `NOT RECORDED`
-  and are not used in any injury comparison. [Delete if no injury analysis appears in this report.]
+  and are not used in any injury comparison.
 - **Unknown values:** `UNKNOWN` entries (weather, lighting, road surface) were left as they are.
 
 ## Exploratory Analysis
@@ -29,10 +29,9 @@
 **How did 2020 compare with other years?**
 
 - Monthly crashes were at their lowest after Illinois' stay-at-home order and returned to their usual
-  level by [MONTH, verify from the monthly table]. [Figure: monthly crashes, 2018-2025.]
+  level by July 2020. [Figure: monthly crashes, 2018-2025.]
 - The ten quietest days of the eight years all fall between 2020-03-22 and 2020-04-12, at 85 to 124
-  crashes, against about 300 on a typical day. The lowest was 2020-03-29 (85 crashes).
-  [Add the stay-at-home order date once verified: DATE + source.]
+  crashes, against about 300 on a typical day. The lowest was 2020-03-29 (85 crashes). [Stay at home order effective March 21 2020](https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2020/march/StayAtHomeOrder.html)
 
 ### When crashes happen
 
@@ -40,7 +39,7 @@
 
 - Crashes concentrate on weekdays (Mon-Fri) around commuting hours. There is a morning peak at 8:00
   (with 7:00 also high), crashes build from about 14:00 to a maximum at 17:00, and they taper off after 18:00.
-  [Figure: weekday by hour heatmap. Verify the hours and the busiest weekday on the full 2018-2025 data.]
+  [Figure: weekday by hour heatmap.]
 - This is consistent with commuting patterns. The data has no traffic volume, so it cannot show that rush hour
   is riskier per vehicle, only that more crashes happen when more cars are on the road.
 
